@@ -13,36 +13,8 @@
       "accentColor": "#EAB308",
       "version": "1.0.0",
       "downloadUrl": "https://github.com/Verland124/KitonyLauncher/releases/download/cph-v1.0.0/CrushPropHunt_v1.0.0.zip",
-      "exeRelativePath": "CrashPropHunt.exe",
+      "exeRelativePath": "CrushPropHunt.exe",
       "comingSoon": false
     },
-    {
-      "id": "neon-protocol",
-      "title": "Neon Protocol",
-      "subtitle": "Кооперативный киберпанк-шутер",
-      "genre": "Киберпанк • Кооп • Шутер",
-      "description": "Проникни в закрытые корпоративные сектора мегаполиса будущего. Взламывай системы безопасности, комбинируй импланты и выполняй контракты в одиночку или в отряде до 4 игроков. Закрытое тестирование уже близко.",
-      "bannerUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1600&q=80",
-      "iconUrl": "",
-      "accentColor": "#8B5CF6",
-      "version": "0.1.0",
-      "downloadUrl": "",
-      "exeRelativePath": "NeonProtocol.exe",
-      "comingSoon": true
-    },
-    {
-      "id": "void-drifters",
-      "title": "Void Drifters",
-      "subtitle": "Выживание на краю неизведанной галактики",
-      "genre": "Выживание • Космос • Песочница",
-      "description": "Собери собственный корабль из обломков древних станций, исследуй аномальные сектора и раскрой тайну исчезнувшей экспедиции. Следите за новостями разработки прямо в лаунчере.",
-      "bannerUrl": "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1600&q=80",
-      "iconUrl": "",
-      "accentColor": "#F59E0B",
-      "version": "0.0.1",
-      "downloadUrl": "",
-      "exeRelativePath": "VoidDrifters.exe",
-      "comingSoon": true
-    }
-  ]
+    
 }
