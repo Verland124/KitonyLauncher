@@ -1,6 +1,6 @@
 {
   "launcherVersion": "1.0.0",
-  "launcherDownloadUrl": "https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest/download/KitonyLauncher.exe",
+  "launcherDownloadUrl": "https://github.com/Verland124/KitonyLauncher/releases/download/launcher-v1.0.0/KitonyLauncher.exe",
   "games": [
     {
       "id": "crash-prop-hunt",
