@@ -30,6 +30,20 @@
       "exeRelativePath": "FortNight.exe",
       "comingSoon": false
     },
+    {
+      "id": "KitonyCraft",
+      "title": "KitonyCraft",
+      "subtitle": "Майнкрафт лаунчер",
+      "genre": "Приложения",
+      "description": "Майнкрафт",
+      "bannerUrl": "",
+      "iconUrl": "",
+      "accentColor": "#EAB308",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/Verland124/KitonyLauncher/releases/download/kc-v1.0.0/KitonyCraft-Setup-2.0.0.exe",
+      "exeRelativePath": "KitonyCraft-Setup-2.0.0.exe",
+      "comingSoon": false
+    },
      {
       "id": "locallink",
       "title": "LocalLink",
